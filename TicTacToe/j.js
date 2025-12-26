@@ -1,5 +1,3 @@
-let first=prompt("enter 1st player name");
-let second=prompt("enter 2nd player name");
 
 let boxes=document.querySelectorAll(".box");
 let resb=document.querySelector(".reset");
